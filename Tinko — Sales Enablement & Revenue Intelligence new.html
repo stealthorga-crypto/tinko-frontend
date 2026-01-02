@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<!-- saved from url=(0017)https://tinko.in/ -->
+<html lang="en" class="scroll-smooth"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tinko — Sales Enablement &amp; Revenue Intelligence</title>
+    <meta name="description" content="AI-powered revenue recovery and sales enablement for e-commerce. Turn failed payments into human connections.">
+
+    <!-- FINAL DEV CSP (Clean & Secure) -->
+    <meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; script-src &#39;self&#39; &#39;unsafe-inline&#39; https://checkout.razorpay.com https://js.stripe.com https://checkout.payu.in https://checkout.cashfree.com https://api.ccavenue.com https://unpkg.com https://cdn.auth0.com; style-src &#39;self&#39; &#39;unsafe-inline&#39; https://unpkg.com https://cdn.jsdelivr.net https://fonts.googleapis.com; style-src-elem &#39;self&#39; &#39;unsafe-inline&#39; https://unpkg.com https://cdn.jsdelivr.net https://fonts.googleapis.com; font-src &#39;self&#39; https://unpkg.com https://cdn.jsdelivr.net https://fonts.gstatic.com data:; img-src &#39;self&#39; https://cdn.worldvectorlogo.com https://grainy-gradients.vercel.app data:; connect-src &#39;self&#39; https://*.trycloudflare.com https://api.tinko.in https://tinko.in https://unpkg.com https://*.vercel.app https://*.auth0.com; frame-src https://checkout.razorpay.com https://js.stripe.com https://checkout.payu.in https://checkout.cashfree.com https://api.ccavenue.com; base-uri &#39;self&#39;; form-action &#39;self&#39;;">
+
+    <!-- Tailwind (Local Build) -->
+    <link rel="stylesheet" href="./Tinko — Sales Enablement &amp; Revenue Intelligence new_files/output.css">
+
+    <link rel="icon" type="image/png" href="https://tinko.in/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link href="./Tinko — Sales Enablement &amp; Revenue Intelligence new_files/css2" rel="stylesheet">
+
+
+    <!-- Phosphor Icons (CSP FIXED) -->
+    <script src="./Tinko — Sales Enablement &amp; Revenue Intelligence new_files/web"></script><link rel="stylesheet" type="text/css" href="./Tinko — Sales Enablement &amp; Revenue Intelligence new_files/style.css"><link rel="stylesheet" type="text/css" href="./Tinko — Sales Enablement &amp; Revenue Intelligence new_files/style(1).css"><link rel="stylesheet" type="text/css" href="./Tinko — Sales Enablement &amp; Revenue Intelligence new_files/style(2).css"><link rel="stylesheet" type="text/css" href="./Tinko — Sales Enablement &amp; Revenue Intelligence new_files/style(3).css"><link rel="stylesheet" type="text/css" href="./Tinko — Sales Enablement &amp; Revenue Intelligence new_files/style(4).css"><link rel="stylesheet" type="text/css" href="./Tinko — Sales Enablement &amp; Revenue Intelligence new_files/style(5).css">
+
+
+
+    <style>
+        :root {
+            --tinko-blue: #0066FF;
+            --tinko-dark: #000208;
+            --tinko-bg: #00030a;
+            --tinko-sky: #38BDF8;
+            --tinko-accent: #6366f1;
+            --tinko-emerald: #10b981;
+        }
+
+        body {
+            background-color: var(--tinko-bg);
+            color: #F8FAFC;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        .font-outfit {
+            font-family: 'Outfit', sans-serif;
+        }
+
+        /* Noise Texture Overlay */
+        .noise-overlay::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://grainy-gradients.vercel.app/noise.svg');
+            opacity: 0.05;
+            z-index: 9999;
+            pointer-events: none;
+            filter: contrast(150%) brightness(100%);
+        }
+
+        .bento-card {
+            background: rgba(255, 255, 255, 0.02);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .bento-card:hover {
+            transform: translateY(-5px) scale(1.01);
+            border-color: rgba(0, 102, 255, 0.3);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), 0 0 20px rgba(0, 102, 255, 0.1);
+        }
+
+        /* Animated Border Magic */
+        .premium-border::after {
+            content: "";
+            position: absolute;
+            inset: -1px;
+            background: linear-gradient(90deg, transparent, rgba(0, 102, 255, 0.5), transparent);
+            background-size: 200% 100%;
+            animation: border-flow 4s linear infinite;
+            z-index: -1;
+            border-radius: inherit;
+        }
+
+        @keyframes border-flow {
+            0% {
+                background-position: 200% 0;
+            }
+
+            100% {
+                background-position: -200% 0;
+            }
+        }
+
+        .hero-gradient {
+            background: radial-gradient(circle at 50% -20%, rgba(0, 102, 255, 0.15), transparent 70%);
+        }
+
+        .glass-nav {
+            background: rgba(0, 3, 10, 0.5);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+        }
+
+        .text-glow-hero {
+            filter: drop-shadow(0 0 30px rgba(0, 102, 255, 0.3));
+        }
+
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+
+        .section-spacing {
+            padding-top: 12rem;
+            padding-bottom: 12rem;
+        }
+
+        /* Reveal on Scroll */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .selection\:bg-brand-500::selection {
+            background-color: var(--tinko-blue);
+        }
+
+        .btn-premium {
+            background: linear-gradient(135deg, var(--tinko-blue) 0%, var(--tinko-accent) 100%);
+            box-shadow: 0 4px 15px rgba(0, 102, 255, 0.3);
+            transition: all 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+            color: white;
+            font-weight: 700;
+        }
+
+        .btn-premium:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 30px rgba(0, 102, 255, 0.5);
+        }
+
+        .input-dark {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: white;
+            transition: all 0.2s ease;
+        }
+
+        .input-dark:focus {
+            border-color: var(--tinko-sky);
+            box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.2);
+            outline: none;
+        }
+
+        .animate-gradient-x {
+            background-size: 200% 200%;
+            animation: gradient-x 5s ease infinite;
+        }
+
+        @keyframes gradient-x {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        /* Fix for Gradient Text Clipping and Visibility */
+        .premium-gradient-text {
+            background-image: linear-gradient(to right, #0066FF, #818CF8, #38BDF8);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            color: #818CF8;
+            /* Fallback */
+            display: inline-block;
+        }
+
+        @supports (-webkit-background-clip: text) or (background-clip: text) {
+            .premium-gradient-text {
+                color: transparent;
+            }
+        }
+    </style>
+</head>
+
+
+<body class="noise-overlay bg-[#00030a] text-slate-100 antialiased relative selection:bg-blue-600 selection:text-white" data-new-gr-c-s-check-loaded="14.1267.0" data-gr-ext-installed="">
+
+    <!-- Background Blur Effects -->
+    <div class="fixed inset-0 z-0 pointer-events-none overflow-hidden">
+        <div class="absolute -top-[20%] -left-[10%] w-[50%] h-[50%] bg-blue-200 rounded-full blur-[120px] opacity-20">
+        </div>
+        <div class="absolute top-[40%] -right-[10%] w-[40%] h-[40%] bg-indigo-200 rounded-full blur-[120px] opacity-20">
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="fixed w-full z-50 transition-all duration-300 glass-nav" id="navbar" style="background: rgba(0, 3, 10, 0.8);">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="https://tinko.in/index.html" class="flex items-center gap-3 group">
+                <img src="logo.png.jpeg" alt="Tinko Logo" class="h-10 w-auto object-contain transition-transform group-hover:scale-105">
+            </a>
+
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-400">
+                <a href="https://tinko.in/#product" class="hover:text-white transition">Product</a>
+                <a href="https://tinko.in/#integrations" class="hover:text-white transition">Integrations</a>
+                <a href="https://tinko.in/#security" class="hover:text-white transition">Security</a>
+                <a href="https://tinko.in/#pricing" class="hover:text-white transition">Pricing</a>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <a href="https://tinko.in/login.html" class="hidden md:block text-sm font-medium text-slate-400 hover:text-white transition">Login</a>
+                <a href="https://tinko.in/login.html" class="btn-premium text-white px-6 py-3 rounded-full text-sm font-bold transition flex items-center gap-2">
+                    Get Started <i class="ph-bold ph-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN HERO -->
+    <main class="relative z-10 pt-40 pb-20 px-6 hero-gradient">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+
+            <div class="max-w-2xl animate-fade-in-up">
+
+                <h1 class="text-5xl lg:text-7xl font-black tracking-tight text-white mb-6 leading-[1.1]">
+                    Your fastest path to<br>
+                    <span class="premium-gradient-text">revenue recovery</span>
+                </h1>
+
+                <p class="text-xl text-slate-300 mb-8 leading-relaxed max-w-2xl">
+                    Turn failed payments into recovered revenue—automatically. AI-powered recovery across WhatsApp & Email that works while you sleep.
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-4 mb-12">
+                    <a href="https://tinko.in/login.html" class="btn-premium text-white h-14 px-8 rounded-full font-semibold transition flex items-center justify-center gap-2 text-base">
+                        Get Started Free <i class="ph-bold ph-arrow-right"></i>
+                    </a>
+                    <a href="#product" class="text-white h-14 px-8 rounded-full font-semibold transition flex items-center justify-center gap-2 text-base border border-white/10 hover:border-white/30 bg-white/5">
+                        See How It Works
+                    </a>
+                </div>
+
+                <!-- Stats Bar -->
+                <div class="flex flex-wrap gap-8 text-sm">
+                    <div>
+                        <div class="text-2xl font-black text-white">₹2Cr+</div>
+                        <div class="text-slate-400">Recovered monthly</div>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-black text-white">2000+</div>
+                        <div class="text-slate-400">Active brands</div>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-black text-white">42%</div>
+                        <div class="text-slate-400">Avg. recovery rate</div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- RIGHT PHONE UI MOCKUP -->
+            <div class="relative lg:h-[600px] w-full flex items-center justify-center animate-fade-in-up" style="animation-delay: 0.2s;">
+                <div class="absolute inset-0 bg-blue-600/10 rounded-full blur-[120px]"></div>
+
+                <!-- Floating Brain Metric -->
+                <div class="absolute -left-12 top-1/4 hidden xl:block animate-float -translate-x-full" style="animation-delay: 1s;">
+                    <div class="bg-black/40 backdrop-blur-2xl p-5 rounded-3xl border border-white/10 shadow-2xl">
+                        <div class="text-[10px] font-black text-blue-400 uppercase tracking-widest mb-1">AI Logic
+                            Accuracy</div>
+                        <div class="text-2xl font-black text-white">99.2%</div>
+                        <div class="w-full h-1 bg-white/5 rounded-full mt-3 overflow-hidden">
+                            <div class="w-[99.2%] h-full bg-blue-500"></div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="relative w-full max-w-md bg-slate-900/80 backdrop-blur-2xl rounded-[2.5rem] shadow-2xl border border-white/10 overflow-hidden transform rotate-[-2deg] hover:rotate-0 transition duration-700 ease-out">
+
+                    <div class="bg-white/5 border-b border-white/5 p-6 flex justify-between items-center">
+                        <div class="flex gap-2">
+                            <div class="w-3 h-3 rounded-full bg-red-500/50"></div>
+                            <div class="w-3 h-3 rounded-full bg-yellow-500/50"></div>
+                            <div class="w-3 h-3 rounded-full bg-green-500/50"></div>
+                        </div>
+                        <div class="text-[10px] font-mono text-slate-500 tracking-widest uppercase">Live_Revenue_Monitor
+                        </div>
+                    </div>
+
+                    <div class="p-8 space-y-8">
+
+                        <div class="flex justify-between items-end">
+                            <div>
+                                <div class="text-xs text-slate-500 font-bold uppercase tracking-widest mb-1">Recovered
+                                    Today</div>
+                                <div class="text-4xl font-black text-white">₹12,450</div>
+                            </div>
+                            <div class="text-emerald-400 bg-emerald-400/10 px-3 py-1 rounded-full text-xs font-bold border border-emerald-400/20">
+                                +18.4%</div>
+                        </div>
+
+                        <div class="space-y-4">
+                            <div class="text-[10px] text-slate-500 font-bold tracking-widest uppercase">Active
+                                Recoveries</div>
+
+                            <!-- Activity 1 -->
+                            <div class="flex items-center gap-4 p-4 rounded-2xl bg-white/5 border border-white/10 relative group">
+                                <div class="w-10 h-10 rounded-xl bg-emerald-500/20 flex items-center justify-center text-emerald-400">
+                                    <i class="ph-bold ph-check"></i>
+                                </div>
+                                <div class="flex-1">
+                                    <div class="text-sm font-bold text-white">Order #8821 Recovered</div>
+                                    <div class="text-[11px] text-slate-500">Auto-recovered via WhatsApp</div>
+                                </div>
+                                <div class="text-sm font-bold text-emerald-400">₹4.2k</div>
+                            </div>
+
+                            <!-- Activity 2 -->
+                            <div class="flex items-center gap-4 p-4 rounded-2xl bg-blue-500/10 border border-blue-500/20 relative overflow-hidden">
+                                <div class="absolute bottom-0 left-0 h-[2px] bg-blue-500 w-1/2"></div>
+                                <div class="w-10 h-10 rounded-xl bg-blue-500/20 flex items-center justify-center text-blue-400">
+                                    <i class="ph-bold ph-spinner animate-spin"></i>
+                                </div>
+                                <div class="flex-1">
+                                    <div class="text-sm font-bold text-white">Tinko AI Responding...</div>
+                                    <div class="text-[11px] text-slate-400">Handling failure for #8825</div>
+                                </div>
+                                <div class="text-sm font-bold text-slate-500">₹1.9k</div>
+                            </div>
+
+                        </div>
+
+                        <div class="pt-6 border-t border-white/5 flex justify-center items-center gap-2 text-[10px] text-slate-500 font-bold uppercase tracking-widest">
+                            <i class="ph-fill ph-shield-check text-emerald-500"></i> Encrypted AES-256
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="absolute -right-4 bottom-20 bg-slate-900/90 backdrop-blur-xl p-4 rounded-2xl shadow-2xl border border-white/10 flex items-center gap-3 animate-float">
+                    <div class="bg-emerald-500 w-2 h-2 rounded-full animate-pulse"></div>
+                    <div class="text-xs font-bold text-white uppercase tracking-wider">Tinko Live</div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- TRUST INDICATORS -->
+        <div class="mt-32">
+            <div class="max-w-7xl mx-auto px-6">
+                <p class="text-center text-sm font-semibold text-slate-400 mb-12">Trusted by ambitious e-commerce brands and payment platforms</p>
+                <div class="flex flex-wrap justify-center items-center gap-12 md:gap-16 opacity-50 grayscale">
+                    <img src="./Tinko — Sales Enablement &amp; Revenue Intelligence new_files/shopify.svg" class="h-8 filter invert" alt="Shopify">
+                    <img src="./Tinko — Sales Enablement &amp; Revenue Intelligence new_files/woocommerce.svg" class="h-7 filter invert" alt="WooCommerce">
+                    <img src="./Tinko — Sales Enablement &amp; Revenue Intelligence new_files/stripe-4.svg" class="h-8 filter invert" alt="Stripe">
+                    <img src="./Tinko — Sales Enablement &amp; Revenue Intelligence new_files/razorpay.svg" class="h-7 filter invert" alt="Razorpay">
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- HOW IT WORKS -->
+    <section class="section-spacing relative overflow-hidden">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-24">
+                <h2 class="text-4xl md:text-6xl font-black text-white mb-6">Recovery in three steps</h2>
+                <p class="text-slate-300 text-lg max-w-2xl mx-auto leading-relaxed">Simple setup, powerful results. Start recovering lost revenue in minutes.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-12 lg:gap-16">
+                <!-- Step 1 -->
+                <div class="text-center group">
+                    <div class="mb-8 mx-auto w-16 h-16 bg-blue-500/10 rounded-2xl flex items-center justify-center text-blue-400 border border-blue-500/20 text-3xl font-black group-hover:scale-110 transition-all">
+                        1
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-4">Connect your platform</h3>
+                    <p class="text-slate-400 leading-relaxed">Link Shopify, WooCommerce, or your payment gateway. Takes 2 minutes with our one-click integrations.</p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="text-center group">
+                    <div class="mb-8 mx-auto w-16 h-16 bg-blue-500/10 rounded-2xl flex items-center justify-center text-blue-400 border border-blue-500/20 text-3xl font-black group-hover:scale-110 transition-all">
+                        2
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-4">AI handles failures</h3>
+                    <p class="text-slate-400 leading-relaxed">When payments fail, Tinko AI automatically diagnoses the issue and reaches out via WhatsApp or Email.</p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="text-center group">
+                    <div class="mb-8 mx-auto w-16 h-16 bg-emerald-500/10 rounded-2xl flex items-center justify-center text-emerald-400 border border-emerald-500/20 text-3xl font-black group-hover:scale-110 transition-all">
+                        3
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-4">Revenue recovered</h3>
+                    <p class="text-slate-400 leading-relaxed">Customers complete payment through secure recovery links. You get paid, automatically.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCT BENTO SECTION -->
+    <section id="product" class="section-spacing px-6 bg-slate-900/5">
+        <div class="max-w-7xl mx-auto">
+
+            <div class="text-center mb-32 animate-fade-in-up">
+                <div class="text-xs font-black text-blue-500 uppercase tracking-[0.4em] mb-6">Capabilities</div>
+                <h2 class="text-5xl md:text-7xl font-black text-white mb-8">Revenue Recovery Stack.</h2>
+                <p class="text-slate-200 text-xl max-w-2xl mx-auto leading-loose">The complete intelligence layer for
+                    your existing checkout.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 auto-rows-[400px]">
+
+                <!-- CONVERSION GUARD DEEP DIVE -->
+                <div class="md:col-span-2 bento-card rounded-3xl p-10 flex flex-col justify-between group overflow-hidden border-blue-500/20">
+                    <div class="absolute top-0 right-0 p-10 opacity-10 group-hover:opacity-20 transition-all duration-700">
+                        <i class="ph-duotone ph-shield-check text-[15rem] text-blue-400"></i>
+                    </div>
+                    <div class="relative z-10 flex flex-col md:flex-row gap-10 items-start">
+                        <div class="max-w-xs">
+                            <div class="w-14 h-14 bg-blue-500/10 rounded-2xl flex items-center justify-center text-blue-400 mb-8 border border-blue-500/20">
+                                <i class="ph-bold ph-shield-check text-3xl"></i>
+                            </div>
+                            <h3 class="text-3xl font-black text-white mb-6">Conversion Guard</h3>
+                            <p class="text-slate-200 text-sm leading-loose">Real-time health monitoring of payment
+                                gateways. If
+                                a gateway is down, Tinko automatically routes users to an active alternative before they
+                                click 'Pay'.
+                            </p>
+                        </div>
+                        <div class="flex-1 space-y-4 w-full">
+                            <div class="p-4 rounded-xl bg-white/5 border border-white/10 flex items-center justify-between">
+                                <div class="flex items-center gap-3">
+                                    <i class="ph-fill ph-credit-card text-blue-400"></i>
+                                    <span class="text-xs font-bold text-white">Primary Gateway</span>
+                                </div>
+                                <span class="text-[10px] px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 font-black">ACTIVE
+                                    (99.8%)</span>
+                            </div>
+                            <div class="p-4 rounded-xl bg-white/5 border border-white/10 flex items-center justify-between opacity-50">
+                                <div class="flex items-center gap-3">
+                                    <i class="ph-fill ph-warning-circle text-orange-400"></i>
+                                    <span class="text-xs font-bold text-white">Secondary Gateway</span>
+                                </div>
+                                <span class="text-[10px] px-2 py-0.5 rounded-full bg-orange-500/20 text-orange-400 border border-orange-500/30 font-black">DEGRADED</span>
+                            </div>
+                            <div class="text-[10px] text-blue-400 italic">🛡️ Conversion Guard: Switching to alternative
+                                gateway...</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TINKO AI: INTERACTIVE MOCK -->
+                <div class="bento-card rounded-3xl p-0 flex flex-col justify-between group bg-slate-900 border-purple-500/20 overflow-hidden">
+                    <div class="p-6 border-b border-white/5 bg-white/5">
+                        <div class="flex items-center gap-3">
+                            <div class="w-8 h-8 rounded-full bg-blue-600 flex items-center justify-center text-[10px] font-black">
+                                T</div>
+                            <div>
+                                <div class="text-xs font-bold text-white">Tinko AI Concierge</div>
+                                <div class="flex items-center gap-1">
+                                    <div class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></div>
+                                    <span class="text-[8px] text-slate-500 uppercase font-black">Analyzing Intent</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 space-y-4">
+                        <div class="bg-slate-800/80 p-3 rounded-2xl rounded-tl-none text-[11px] text-slate-300 max-w-[80%] border border-white/5">
+                            Hi Arjun! 👋 I noticed your payment for the Premium Set failed due to a bank server error.
+                        </div>
+                        <div class="bg-blue-600 p-3 rounded-2xl rounded-tr-none text-[11px] text-white ml-auto max-w-[80%] font-medium">
+                            I'll try again with my HDFC card.
+                        </div>
+                        <div class="bg-slate-800/80 p-3 rounded-2xl rounded-tl-none text-[11px] text-slate-300 max-w-[80%] border border-white/5">
+                            Great! I've cleared the session. You can use the HDFC card safely now. Link:
+                            <span class="text-blue-400 font-bold block mt-1">tinko.re/8x2</span>
+                        </div>
+                    </div>
+                    <div class="p-4 bg-white/5 border-t border-white/5 text-center">
+                        <span class="text-[10px] font-bold text-blue-400 uppercase tracking-widest">Global Click Graph
+                            Active</span>
+                    </div>
+                </div>
+
+                <!-- NPCI BRAIN: MAPPING -->
+                <div class="bento-card rounded-3xl p-10 flex flex-col justify-between group relative overflow-hidden">
+                    <div class="mb-4">
+                        <div class="w-14 h-14 bg-emerald-500/10 rounded-2xl flex items-center justify-center text-emerald-400 mb-6 border border-emerald-500/20">
+                            <i class="ph-bold ph-arrows-out-line text-3xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-black text-white mb-2 text-glow">NPCI Brain</h3>
+                        <p class="text-slate-200 text-sm">Translating cryptic gateway errors into human-ready insights.
+                        </p>
+                    </div>
+                    <div class="font-mono text-[9px] text-slate-500 bg-black/40 p-4 rounded-xl border border-white/5 space-y-2">
+                        <div><span class="text-emerald-400">INBOUND:</span> RZP_ERROR_302 - Insufficient Funds</div>
+                        <div><span class="text-blue-400">TINKO_CORE:</span> Deploy Empathic Recovery / Alternative Step
+                        </div>
+                        <div><span class="text-purple-400">OUTBOUND:</span> "Hey, no worries! We've saved your items."
+                        </div>
+                    </div>
+                </div>
+
+                <!-- GLOBAL CLICK GRAPH -->
+                <div class="md:col-span-2 bento-card rounded-3xl p-10 relative overflow-hidden group border-indigo-500/20">
+                    <div class="flex flex-col md:flex-row items-center justify-between h-full gap-12 relative z-10">
+                        <div class="max-w-md">
+                            <div class="w-14 h-14 bg-indigo-500/10 rounded-2xl flex items-center justify-center text-indigo-400 mb-8 border border-indigo-500/20">
+                                <i class="ph-bold ph-globe-hemisphere-west text-3xl"></i>
+                            </div>
+                            <h3 class="text-3xl font-black text-white mb-6">Global Click Graph</h3>
+                            <p class="text-slate-200 text-sm leading-loose max-w-sm">We process millions of recovery
+                                events
+                                across 2,000+ brands. Tinko knows exactly which recovery method works best for each
+                                customer profile globally.</p>
+                            <div class="mt-8 flex gap-8">
+                                <div>
+                                    <div class="text-2xl font-black text-white">42%</div>
+                                    <div class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">Avg.
+                                        Conversion</div>
+                                </div>
+                                <div>
+                                    <div class="text-2xl font-black text-white">₹2Cr+</div>
+                                    <div class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">
+                                        Recovered Oct'25</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="hidden lg:block relative w-64 h-48 bg-slate-800/20 rounded-2xl border border-white/5 p-4">
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <i class="ph-fill ph-waves text-6xl text-indigo-500/20 animate-pulse"></i>
+                            </div>
+                            <div class="relative space-y-3">
+                                <div class="w-full h-2 bg-indigo-500/30 rounded-full"></div>
+                                <div class="w-3/4 h-2 bg-indigo-500/20 rounded-full"></div>
+                                <div class="w-1/2 h-2 bg-indigo-500/10 rounded-full"></div>
+                                <div class="w-5/6 h-2 bg-indigo-500/30 rounded-full"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- REVENUE PROTECTION BADGE SECTION -->
+    <section id="security" class="section-spacing px-6">
+        <div class="max-w-7xl mx-auto bento-card rounded-[3rem] p-12 md:p-20 relative overflow-hidden premium-border">
+            <div class="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-emerald-500/10 to-transparent pointer-events-none">
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-16 items-center relative z-10">
+                <div>
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-[10px] font-black text-emerald-400 uppercase tracking-widest mb-8">
+                        The Trust Layer
+                    </div>
+                    <h2 class="text-4xl md:text-5xl font-black text-white mb-6 leading-tight">The Revenue <br><span class="text-emerald-400">Protection Badge.</span></h2>
+                    <p class="text-slate-100 text-lg mb-10 leading-relaxed">Increase checkout confidence by 14%. When
+                        customers see the Tinko Protection Badge, they know that even if a transaction fails, a
+                        human-centric recovery process has their back.</p>
+
+                    <div class="flex flex-wrap gap-4">
+                        <div class="bg-white/5 border border-white/10 px-6 py-4 rounded-2xl">
+                            <div class="text-2xl font-black text-white">14.2%</div>
+                            <div class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">A/B Tested
+                                Uplift</div>
+                        </div>
+                        <div class="bg-white/5 border border-white/10 px-6 py-4 rounded-2xl">
+                            <div class="text-2xl font-black text-white">&lt; 200ms</div>
+                            <div class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">Load Latency
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex justify-center">
+                    <div class="relative group">
+                        <!-- THE ACTUAL BADGE VISUAL -->
+                        <div class="w-64 h-64 bg-slate-900 rounded-3xl border border-white/10 p-8 shadow-2xl flex flex-col items-center justify-center text-center group-hover:border-emerald-500/50 transition-all duration-500">
+                            <div class="w-20 h-20 bg-emerald-500/10 rounded-full flex items-center justify-center mb-6 border border-emerald-500/20">
+                                <i class="ph-fill ph-shield-check text-5xl text-emerald-400"></i>
+                            </div>
+                            <div class="text-white font-black text-xl mb-1 tracking-tight">TINKO SECURED</div>
+                            <div class="text-[10px] font-bold text-slate-500 uppercase tracking-[0.2em]">Revenue
+                                Protection Active</div>
+                        </div>
+                        <!-- GLOW -->
+                        <div class="absolute -inset-4 bg-emerald-500/10 blur-2xl -z-10 rounded-full group-hover:bg-emerald-500/20 transition-all">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMPARISON: TINKO vs OTHERS -->
+    <section class="section-spacing bg-black/40">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="text-center mb-24">
+                <div class="text-xs font-black text-blue-500 uppercase tracking-[0.4em] mb-6">The Advantage</div>
+                <h2 class="text-5xl font-black text-white">Why Tinko?</h2>
+            </div>
+
+            <div class="overflow-hidden rounded-3xl border border-white/5 bento-card">
+                <table class="w-full text-left">
+                    <thead>
+                        <tr class="bg-white/5 border-b border-white/5">
+                            <th class="p-6 text-xs font-black text-slate-400 uppercase tracking-widest">Feature</th>
+                            <th class="p-6 text-xs font-black text-slate-400 uppercase tracking-widest">Standard
+                                Gateways</th>
+                            <th class="p-6 text-xs font-black text-blue-400 uppercase tracking-widest">Tinko
+                                Intelligence</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-white/5">
+                        <tr>
+                            <td class="p-6 text-sm font-bold text-white">Outreach</td>
+                            <td class="p-6 text-sm text-slate-400">Generic "Failed" Email</td>
+                            <td class="p-6 text-sm text-blue-400 font-bold">Brand-Native Tinko AI</td>
+                        </tr>
+                        <tr>
+                            <td class="p-6 text-sm font-bold text-white">Error Handling</td>
+                            <td class="p-6 text-sm text-slate-400">Technical Codes (302)</td>
+                            <td class="p-6 text-sm text-blue-400 font-bold">NPCI Context Mapping</td>
+                        </tr>
+                        <tr>
+                            <td class="p-6 text-sm font-bold text-white">Trust Layer</td>
+                            <td class="p-6 text-sm text-slate-400">None</td>
+                            <td class="p-6 text-sm text-blue-400 font-bold">Revenue Protection Badge</td>
+                        </tr>
+                        <tr>
+                            <td class="p-6 text-sm font-bold text-white">Uptime Prep</td>
+                            <td class="p-6 text-sm text-slate-400">Manual Refresh</td>
+                            <td class="p-6 text-sm text-blue-400 font-bold">Proactive Routing (Guard)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section-spacing bg-slate-900/20">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="bento-card rounded-3xl p-12 md:p-16">
+                <div class="flex flex-col md:flex-row gap-12 items-center">
+                    <div class="flex-1">
+                        <div class="text-2xl md:text-3xl font-bold text-white mb-8 leading-relaxed">
+                            "Tinko recovered more revenue in the first week than we thought possible. It's like having a dedicated recovery team working 24/7—except it's all automated."
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="w-14 h-14 rounded-full bg-gradient-to-br from-blue-500 to-purple-500 flex items-center justify-center text-white font-black text-xl">
+                                R
+                            </div>
+                            <div>
+                                <div class="font-bold text-white">Rohan Verma</div>
+                                <div class="text-sm text-slate-400">Founder, StyleHub</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 gap-8 text-center">
+                        <div>
+                            <div class="text-4xl font-black text-blue-400">₹8L+</div>
+                            <div class="text-sm text-slate-400 mt-2">Recovered monthly</div>
+                        </div>
+                        <div>
+                            <div class="text-4xl font-black text-blue-400">48%</div>
+                            <div class="text-sm text-slate-400 mt-2">Recovery rate</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING & CTA SECTION -->
+    <section id="pricing" class="section-spacing bg-[#00030a] relative overflow-hidden">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-5xl md:text-6xl font-black text-white mb-6">Start recovering revenue today</h2>
+            <p class="text-slate-300 text-xl leading-relaxed mb-12">Join 2,000+ brands using Tinko to turn failed payments into recovered revenue.</p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center mb-16">
+                <a href="https://tinko.in/login.html" class="btn-premium inline-flex items-center gap-3 text-white px-10 py-5 rounded-full font-bold text-lg shadow-2xl">
+                    Get Started Free <i class="ph-bold ph-arrow-right"></i>
+                </a>
+                <a href="#product" class="inline-flex items-center gap-3 text-white px-10 py-5 rounded-full font-bold text-lg border border-white/10 hover:border-white/30 bg-white/5">
+                    View Pricing
+                </a>
+            </div>
+
+            <div class="grid sm:grid-cols-3 gap-8 text-left">
+                <div class="bento-card rounded-2xl p-6">
+                    <i class="ph-bold ph-check-circle text-3xl text-blue-400 mb-4"></i>
+                    <div class="font-bold text-white mb-2">2-minute setup</div>
+                    <div class="text-sm text-slate-400">One-click integration with major platforms</div>
+                </div>
+                <div class="bento-card rounded-2xl p-6">
+                    <i class="ph-bold ph-lightning text-3xl text-blue-400 mb-4"></i>
+                    <div class="font-bold text-white mb-2">Pay for results</div>
+                    <div class="text-sm text-slate-400">Only charged on recovered revenue</div>
+                </div>
+                <div class="bento-card rounded-2xl p-6">
+                    <i class="ph-bold ph-shield-check text-3xl text-blue-400 mb-4"></i>
+                    <div class="font-bold text-white mb-2">Enterprise secure</div>
+                    <div class="text-sm text-slate-400">AES-256 encryption, SOC 2 compliant</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PREMIUM FOOTER -->
+    <footer class="bg-[#010409] border-t border-white/5 pt-20 pb-12">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-16 mb-20">
+                <div class="col-span-1 md:col-span-2">
+                    <a href="https://tinko.in/#" class="flex items-center gap-3 mb-8 group">
+                        <div class="w-12 h-12 bg-gradient-to-tr from-blue-600 to-sky-400 rounded-xl flex items-center justify-center text-white shadow-xl shadow-blue-500/20">
+                            <span class="font-black text-2xl">T</span>
+                        </div>
+                        <span class="font-bold text-2xl tracking-tighter text-white">Tinko</span>
+                    </a>
+                    <p class="text-slate-200 text-lg max-w-sm leading-relaxed">
+                        The world's most intelligent revenue recovery engine. Bridging the gap between intent and
+                        completion.
+                        <br><br>
+                        <span class="text-xs font-black uppercase tracking-widest text-slate-400">A Blocks and Loops
+                            Technologies Platform</span>
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-white mb-6 uppercase tracking-widest text-xs">Ecosystem</h4>
+                    <ul class="space-y-4 text-slate-400">
+                        <li><a href="https://tinko.in/#product" class="hover:text-sky-400 transition">Intelligence</a></li>
+                        <li><a href="https://tinko.in/#integrations" class="hover:text-sky-400 transition">Gateways</a></li>
+                        <li><a href="https://tinko.in/#pricing" class="hover:text-sky-400 transition">ROI Calculator</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-white mb-6 uppercase tracking-widest text-xs">Compliance</h4>
+                    <ul class="space-y-4 text-slate-400">
+                        <li><a href="https://tinko.in/#" class="hover:text-sky-400 transition">Privacy Protocol</a></li>
+                        <li><a href="https://tinko.in/#" class="hover:text-sky-400 transition">Terms of Protocol</a></li>
+                        <li><a href="https://tinko.in/#" class="hover:text-sky-400 transition">Security Audit</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="flex flex-col md:flex-row justify-between items-center pt-10 border-t border-white/5 gap-6">
+                <div>
+                    <p class="text-xs font-bold text-slate-600 tracking-widest uppercase">© 2025 BLOCKS AND LOOPS
+                        TECHNOLOGIES PVT LTD.</p>
+                    <div class="tinko-revenue-badge mt-4"></div> <!-- REVENUE PROTECTION BADGE -->
+                </div>
+                <div class="flex gap-6 text-slate-500">
+                    <a href="https://tinko.in/#" class="hover:text-white transition"><i class="ph-bold ph-twitter-logo text-xl"></i></a>
+                    <a href="https://tinko.in/#" class="hover:text-white transition"><i class="ph-bold ph-linkedin-logo text-xl"></i></a>
+                </div>
+            </div>
+
+            <!-- Revenue Protection Badge Infrastructure -->
+            <script src="./Tinko — Sales Enablement &amp; Revenue Intelligence new_files/badge.js.download"></script>
+        </div>
+    </footer>
+
+    <!-- GLOBAL RECOVERY TOAST -->
+    <div id="toast" class="fixed bottom-8 right-8 bg-[#1e293b]/80 backdrop-blur-xl p-5 rounded-2xl border border-white/10 shadow-2xl transform transition-all duration-700 z-[100] flex items-center gap-4 max-w-xs">
+        <div class="w-12 h-12 rounded-full bg-blue-500/10 flex items-center justify-center text-blue-400 border border-blue-500/20 shrink-0">
+            <i class="ph-fill ph-lightning text-xl"></i>
+        </div>
+        <div>
+            <div class="text-[10px] font-black text-blue-400 uppercase tracking-widest mb-1">Live Recovery</div>
+            <div class="text-sm font-bold text-white" id="toast-text">₹6,700 for a Global Store</div>
+        </div>
+    </div>
+
+    <script>
+        const stores = ["Luxury Brand", "Electronics Hub", "D2C Label", "SaaS Platform", "Global Store"];
+        const amounts = [4500, 12800, 899, 32000, 1500, 6700];
+
+        function showToast() {
+            const toast = document.getElementById('toast');
+            const text = document.getElementById('toast-text');
+            const amount = amounts[Math.floor(Math.random() * amounts.length)];
+            const store = stores[Math.floor(Math.random() * stores.length)];
+
+            text.innerHTML = `₹${amount.toLocaleString('en-IN')} for a ${store}`;
+            toast.classList.remove('translate-x-[150%]');
+
+            setTimeout(() => {
+                toast.classList.add('translate-x-[150%]');
+            }, 6000);
+        }
+
+        setTimeout(showToast, 3000);
+        setInterval(showToast, 18000);
+
+        // PREMIUM: Force Scroll to Top on Refresh
+        if (history.scrollRestoration) {
+            history.scrollRestoration = 'manual';
+        }
+        window.scrollTo(0, 0);
+
+        // Reveal on Scroll Logic
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section, .bento-card').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Simple parallax on scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.style.background = "rgba(0, 3, 10, 0.8)";
+            } else {
+                nav.style.background = "rgba(0, 3, 10, 0.5)";
+            }
+        });
+    </script>
+
+
+</body><grammarly-desktop-integration data-grammarly-shadow-root="true"><template shadowrootmode="open"><style>
+      div.grammarly-desktop-integration {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+        -moz-user-select: none;
+        -webkit-user-select: none;
+        -ms-user-select:none;
+        user-select:none;
+      }
+
+      div.grammarly-desktop-integration:before {
+        content: attr(data-content);
+      }
+    </style><div aria-label="grammarly-integration" role="group" tabindex="-1" class="grammarly-desktop-integration" data-content="{&quot;mode&quot;:&quot;full&quot;,&quot;isActive&quot;:true,&quot;isUserDisabled&quot;:false}"></div></template></grammarly-desktop-integration></html>
